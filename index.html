@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Veeti Dewangan — AI/ML Engineer & Software Developer">
 <meta property="og:description" content="AI/ML Engineer and Software Developer building intelligent systems across RAG, computer vision, NLP, and applied AI.">
-<meta property="og:url" content="">
+<meta property="og:url" content="https://veetidewangan.github.io/portfolio/">
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Veeti Dewangan — AI/ML Engineer & Software Developer">
@@ -1362,7 +1362,7 @@ footer {
     </nav>
 
     <div class="nav-actions">
-      <a class="nav-resume" href="https://drive.google.com/file/d/1zKxr_dzrr1FpSbeqQEK0ReVOdD3_OPoV/view?usp=sharing" target="_blank" rel="noopener" aria-label="Download Resume">
+      <a class="nav-resume" href="./Veeti_Dewangan_Resume.pdf" target="_blank" rel="noopener" aria-label="Download Resume">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
         <span>Resume</span>
       </a>
@@ -1392,7 +1392,7 @@ footer {
       <a href="#contact">Contact</a>
     </div>
     <div class="mobile-actions">
-      <a class="btn btn-primary btn-sm" href="https://drive.google.com/file/d/1zKxr_dzrr1FpSbeqQEK0ReVOdD3_OPoV/view?usp=sharing" target="_blank" rel="noopener">Resume ↗</a>
+      <a class="btn btn-primary btn-sm" href="./Veeti_Dewangan_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
       <a class="btn btn-outline btn-sm" href="https://github.com/VeetiDewangan" target="_blank" rel="noopener">GitHub</a>
       <a class="btn btn-outline btn-sm" href="https://linkedin.com/in/veeti-dewangan" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn btn-outline btn-sm" href="mailto:veetidew@gmail.com">Email</a>
@@ -1418,7 +1418,7 @@ footer {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
           View Projects
         </a>
-        <a class="btn btn-primary" href="https://drive.google.com/file/d/1zKxr_dzrr1FpSbeqQEK0ReVOdD3_OPoV/view?usp=sharing" target="_blank" rel="noopener">
+        <a class="btn btn-primary" href="./Veeti_Dewangan_Resume.pdf" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
           Resume
         </a>
@@ -1434,7 +1434,7 @@ footer {
 
     <!-- Pipeline Visual -->
     <div class="hero-visual reveal">
-      <div class="pipeline-diagram" role="img" aria-label="Repo Rover system architecture diagram showing the pipeline from natural language query through AST chunking, Gemini embeddings, TiDB vector search, and Llama 3 to produce code explanations.">
+      <div class="pipeline-diagram" role="img" aria-label="Repo Rover system architecture diagram showing the pipeline from natural language query through AST chunking, 768-dim Gemini embeddings, TiDB SQL vector search, and Gemini 2.5 Flash to produce code explanations.">
         <p class="pipeline-title">Architecture — Repo Rover</p>
         <div class="pipeline-nodes" aria-hidden="true">
 
@@ -1444,7 +1444,7 @@ footer {
               <span class="p-label">Natural Language Query</span>
               <span class="p-sub">user input</span>
             </div>
-            <div class="p-tooltip">Developer types a question about a codebase in plain English</div>
+            <div class="p-tooltip">Developer queries a GitHub repository in plain English</div>
           </div>
 
           <div class="p-connector">
@@ -1455,9 +1455,9 @@ footer {
             <div class="p-icon">🌳</div>
             <div class="p-text">
               <span class="p-label">AST-based Chunking</span>
-              <span class="p-sub">function &amp; class boundaries</span>
+              <span class="p-sub">class &amp; function boundaries</span>
             </div>
-            <div class="p-tooltip">Code split at AST boundaries so each chunk stays semantically complete</div>
+            <div class="p-tooltip">Unstructured code split at syntax boundaries so each chunk stays semantically complete</div>
           </div>
 
           <div class="p-connector">
@@ -1468,9 +1468,9 @@ footer {
             <div class="p-icon">✦</div>
             <div class="p-text">
               <span class="p-label">Gemini Embeddings</span>
-              <span class="p-sub">semantic vectors</span>
+              <span class="p-sub">768-dim vectors</span>
             </div>
-            <div class="p-tooltip">Chunks converted to high-dimensional vectors using Gemini embedding model</div>
+            <div class="p-tooltip">Code chunks indexed as dense 768-dimensional semantic vectors</div>
           </div>
 
           <div class="p-connector">
@@ -1481,9 +1481,9 @@ footer {
             <div class="p-icon">⚡</div>
             <div class="p-text">
               <span class="p-label">TiDB Vector Search</span>
-              <span class="p-sub">top-5 retrieval</span>
+              <span class="p-sub">VEC_COSINE_DISTANCE · top-5</span>
             </div>
-            <div class="p-tooltip">Serverless vector DB retrieves the 5 most relevant code chunks per query</div>
+            <div class="p-tooltip">Native SQL VEC_COSINE_DISTANCE hybrid queries surface the top-5 snippets in sub-second latency</div>
           </div>
 
           <div class="p-connector">
@@ -1491,12 +1491,12 @@ footer {
           </div>
 
           <div class="p-node">
-            <div class="p-icon">🦙</div>
+            <div class="p-icon">✨</div>
             <div class="p-text">
-              <span class="p-label">Llama 3</span>
-              <span class="p-sub">reasoning &amp; generation</span>
+              <span class="p-label">Gemini 2.5 Flash</span>
+              <span class="p-sub">contextual generation</span>
             </div>
-            <div class="p-tooltip">LLM receives retrieved code + query, generates explanation or refactoring suggestion</div>
+            <div class="p-tooltip">Orchestrates retrieved snippets + query to generate explanations and refactoring guidance</div>
           </div>
 
           <div class="p-connector">
@@ -1528,8 +1528,8 @@ footer {
       <div class="about-cards reveal">
         <div class="about-card">
           <span class="about-card-label">Education</span>
-          <div class="about-card-value">8.81 CGPA</div>
-          <p class="about-card-sub">B.Tech, Computer Science &amp; Engineering — AI and Machine Learning<br>Vellore Institute of Technology · Expected 2027</p>
+          <div class="about-card-value">8.86 / 10 CGPA</div>
+          <p class="about-card-sub">B.Tech, Computer Science &amp; Engineering (AIML)<br>Vellore Institute of Technology · Kothri Kalan, MP · Expected 2027</p>
         </div>
         <div class="about-fact-row">
           <div class="about-fact">
@@ -1593,81 +1593,84 @@ footer {
           <div class="chip-row">
             <span class="chip chip-primary">RAG</span>
             <span class="chip chip-primary">LLMs</span>
-            <span class="chip chip-primary">Computer Vision</span>
-            <span class="chip chip-primary">NLP</span>
+            <span class="chip chip-primary">Vector Search</span>
+            <span class="chip chip-primary">Embeddings</span>
           </div>
         </div>
         <div class="skill-tier">
-          <span class="skill-tier-label">Applied</span>
+          <span class="skill-tier-label">NLP &amp; Generative AI</span>
           <div class="chip-row">
+            <span class="chip">Google Gemini API</span>
+            <span class="chip">LLM Applications</span>
+            <span class="chip">Semantic Search</span>
+            <span class="chip">Intent Classification</span>
+            <span class="chip">Prompt Engineering</span>
+            <span class="chip">Computer Vision</span>
             <span class="chip">Machine Learning</span>
-            <span class="chip">Generative AI</span>
-            <span class="chip">Feature Engineering</span>
-            <span class="chip">Model Evaluation</span>
           </div>
         </div>
       </div>
 
-      <!-- Card 2: Programming -->
+      <!-- Card 2: Programming & Backend -->
       <div class="skill-card reveal">
         <span class="skill-cat-num">02</span>
-        <div class="skill-cat-title">Programming</div>
+        <div class="skill-cat-title">Programming &amp; Backend</div>
         <div class="skill-tier">
-          <span class="skill-tier-label">Primary</span>
+          <span class="skill-tier-label">Languages</span>
           <div class="chip-row">
             <span class="chip chip-primary">Python</span>
             <span class="chip chip-primary">C++</span>
-          </div>
-        </div>
-        <div class="skill-tier">
-          <span class="skill-tier-label">Concepts</span>
-          <div class="chip-row">
-            <span class="chip">OOP</span>
-            <span class="chip">Data Structures &amp; Algorithms</span>
-          </div>
-        </div>
-        <div class="skill-tier">
-          <span class="skill-tier-label">Web</span>
-          <div class="chip-row">
-            <span class="chip">HTML5</span>
-            <span class="chip">CSS3</span>
             <span class="chip">JavaScript (ES6+)</span>
           </div>
         </div>
+        <div class="skill-tier">
+          <span class="skill-tier-label">Backend &amp; APIs</span>
+          <div class="chip-row">
+            <span class="chip">REST APIs</span>
+            <span class="chip">FastAPI</span>
+            <span class="chip">Flask</span>
+          </div>
+        </div>
+        <div class="skill-tier">
+          <span class="skill-tier-label">Foundations &amp; Web</span>
+          <div class="chip-row">
+            <span class="chip">OOP</span>
+            <span class="chip">Data Structures &amp; Algorithms</span>
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+          </div>
+        </div>
       </div>
 
-      <!-- Card 3: Data -->
+      <!-- Card 3: Data & Databases -->
       <div class="skill-card reveal">
         <span class="skill-cat-num">03</span>
-        <div class="skill-cat-title">Data &amp; Analytics</div>
+        <div class="skill-cat-title">Data &amp; Databases</div>
         <div class="skill-tier">
-          <span class="skill-tier-label">Core libraries</span>
+          <span class="skill-tier-label">Data Engineering</span>
           <div class="chip-row">
             <span class="chip chip-primary">Pandas</span>
-            <span class="chip chip-primary">NumPy</span>
+            <span class="chip chip-primary">Data Pipelines</span>
+            <span class="chip">Text Parsing</span>
+            <span class="chip">Data Validation</span>
+            <span class="chip">NumPy</span>
           </div>
         </div>
         <div class="skill-tier">
-          <span class="skill-tier-label">Databases &amp; BI</span>
+          <span class="skill-tier-label">Databases &amp; Analytics</span>
           <div class="chip-row">
+            <span class="chip">TiDB Serverless (Vector DB)</span>
             <span class="chip">MySQL</span>
             <span class="chip">Power BI</span>
-          </div>
-        </div>
-        <div class="skill-tier">
-          <span class="skill-tier-label">Methods</span>
-          <div class="chip-row">
             <span class="chip">EDA</span>
-            <span class="chip">Data Cleaning</span>
-            <span class="chip">Statistical Analysis</span>
           </div>
         </div>
       </div>
 
-      <!-- Card 4: Frameworks & Systems -->
+      <!-- Card 4: Frameworks, Cloud & Tools -->
       <div class="skill-card reveal">
         <span class="skill-cat-num">04</span>
-        <div class="skill-cat-title">Frameworks &amp; Systems</div>
+        <div class="skill-cat-title">Frameworks, Cloud &amp; Tools</div>
         <div class="skill-tier">
           <span class="skill-tier-label">AI / ML Stack</span>
           <div class="chip-row">
@@ -1679,13 +1682,14 @@ footer {
           </div>
         </div>
         <div class="skill-tier">
-          <span class="skill-tier-label">Infrastructure</span>
+          <span class="skill-tier-label">Cloud &amp; Tools</span>
           <div class="chip-row">
-            <span class="chip">TiDB Serverless</span>
-            <span class="chip">AWS</span>
+            <span class="chip">AWS (Cloud Practitioner)</span>
+            <span class="chip">Vercel</span>
             <span class="chip">Streamlit</span>
-            <span class="chip">Flask</span>
+            <span class="chip">Web Speech API</span>
             <span class="chip">Git</span>
+            <span class="chip">GitHub</span>
           </div>
         </div>
       </div>
@@ -1719,8 +1723,8 @@ footer {
           <span class="project-num">P01</span>
           <span class="project-date">Jun – Sep 2025</span>
         </div>
-        <h3 class="project-name">Repo Rover — AI-Powered Code Navigator</h3>
-        <p class="project-purpose">Search and understand large codebases in plain English. No grep, no manual reading — just ask.</p>
+        <h3 class="project-name">Repo Rover — Codebase RAG Navigator &amp; Vector Search Engine</h3>
+        <p class="project-purpose">AI-driven RAG codebase intelligence platform enabling developers to query, inspect, and navigate large GitHub repositories via natural language.</p>
 
         <div class="mini-arch" aria-label="System architecture">
           <span class="mini-arch-title">Architecture</span>
@@ -1729,11 +1733,11 @@ footer {
             <span class="arch-arrow">→</span>
             <span class="arch-node">AST Chunking</span>
             <span class="arch-arrow">→</span>
-            <span class="arch-node">Gemini Embeddings</span>
+            <span class="arch-node">768-dim Embeddings</span>
             <span class="arch-arrow">→</span>
-            <span class="arch-node">TiDB Vector</span>
+            <span class="arch-node">TiDB SQL Vector</span>
             <span class="arch-arrow">→</span>
-            <span class="arch-node">Llama 3</span>
+            <span class="arch-node">Gemini 2.5 Flash</span>
             <span class="arch-arrow">→</span>
             <span class="arch-node">Explanation</span>
           </div>
@@ -1741,17 +1745,17 @@ footer {
 
         <div class="project-tech" aria-label="Technologies used">
           <span class="tech-chip">Python</span>
-          <span class="tech-chip">LangChain</span>
+          <span class="tech-chip">TiDB Serverless Vector DB</span>
           <span class="tech-chip">Gemini Embeddings</span>
-          <span class="tech-chip">TiDB Serverless</span>
-          <span class="tech-chip">Llama 3</span>
+          <span class="tech-chip">Gemini 2.5 Flash</span>
+          <span class="tech-chip">LangChain</span>
           <span class="tech-chip">Streamlit</span>
         </div>
 
         <div class="project-points">
-          <div class="project-point">AST-boundary chunking preserves function and class context — retrieval is semantically accurate, not just lexically close.</div>
-          <div class="project-point">Top-5 code snippets retrieved per query via Gemini embeddings + TiDB vector search, then fed to Llama 3 for generation.</div>
-          <div class="project-point">Generates explanations and refactor suggestions by chaining retrieval, prompting, and local LLM inference.</div>
+          <div class="project-point">End-to-end data pipeline using AST-based semantic chunking at syntax boundaries (classes and functions), indexing dense 768-dim embeddings into TiDB Serverless.</div>
+          <div class="project-point">Hybrid vector retrieval executing native SQL VEC_COSINE_DISTANCE queries to surface the top-5 most relevant code snippets with sub-second latency.</div>
+          <div class="project-point">Contextual retrieval and code generation orchestrated with Gemini 2.5 Flash to deliver explanations and refactoring recommendations in a unified Streamlit UI.</div>
         </div>
 
         <div class="project-actions">
@@ -1799,23 +1803,21 @@ footer {
       <article class="project-card reveal" data-accent="coral" data-project="voicecart" tabindex="0" role="button" aria-haspopup="dialog" aria-label="VoiceCart AI project — click to view case study">
         <div class="project-meta">
           <span class="project-num">P03</span>
-          <span class="project-date">2026</span>
+          <span class="project-date">Jul – Sep 2026</span>
         </div>
-        <h3 class="project-name">VoiceCart AI — Multilingual Voice Shopping Assistant</h3>
-        <p class="project-purpose">A voice-activated grocery assistant that runs entirely in the browser — add, update, and remove items just by speaking, in four languages.</p>
+        <h3 class="project-name">VoiceCart AI — Multilingual Smart Voice Grocery Assistant</h3>
+        <p class="project-purpose">Full-stack AI voice grocery assistant (JavaScript front end, Python Flask backend) handling real-time speech commands across 4 languages: English, Hindi, Spanish, and French.</p>
         <div class="project-tech">
           <span class="tech-chip">JavaScript (ES6+)</span>
           <span class="tech-chip">Web Speech API</span>
           <span class="tech-chip">Web Audio API</span>
-          <span class="tech-chip">HTML5</span>
-          <span class="tech-chip">CSS3</span>
           <span class="tech-chip">Python Flask</span>
           <span class="tech-chip">Vercel</span>
         </div>
         <div class="project-points">
-          <div class="project-point">NLP engine classifies voice commands into four intents (ADD, REMOVE, REDUCE, SET_QTY) using Unicode-safe regex — correctly handles Devanagari script.</div>
-          <div class="project-point">Supports English, Hindi (Devanagari &amp; Hinglish), Spanish, and French — including fractional units like "aadha kilo" and "quarter kg".</div>
-          <div class="project-point">Smart substitution suggestions, recipe kits, and live catalog validation with audio feedback on every state change.</div>
+          <div class="project-point">Client-side intent classification engine via Web Speech API distinguishing 4 core actions (ADD, REMOVE, REDUCE, SET_QTY) with zero misinterpretations.</div>
+          <div class="project-point">Custom regex Unicode parser handling Devanagari script and colloquial regional measurements (“aadha kilo”, “dedh litre”, “1 1/2 dozen”) into precise numeric quantities.</div>
+          <div class="project-point">Deployed to production on Vercel with persistent local state and automated fallback audio feedback, achieving zero cold-start latency.</div>
         </div>
         <div class="project-actions">
           <a class="btn btn-outline btn-sm" href="https://github.com/VeetiDewangan/VoiceCart-AI" target="_blank" rel="noopener" onclick="event.stopPropagation()">GitHub ↗</a>
@@ -1877,7 +1879,7 @@ footer {
             <span class="timeline-date">Jun – Sep 2025</span>
             <div class="timeline-title">Repo Rover</div>
             <span class="timeline-tag tag-project">Project</span>
-            <p class="timeline-desc">Built an AI-powered code navigator using RAG, AST chunking, Gemini embeddings, TiDB vector search, and Llama 3.</p>
+            <p class="timeline-desc">Codebase RAG navigator using AST chunking, 768-dim Gemini embeddings, TiDB SQL VEC_COSINE_DISTANCE vector search, and Gemini 2.5 Flash.</p>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot"></div>
@@ -1895,10 +1897,10 @@ footer {
           </div>
           <div class="timeline-item">
             <div class="timeline-dot"></div>
-            <span class="timeline-date">2026</span>
+            <span class="timeline-date">Jul – Sep 2026</span>
             <div class="timeline-title">VoiceCart AI</div>
             <span class="timeline-tag tag-project">Project</span>
-            <p class="timeline-desc">Multilingual browser-native voice shopping assistant supporting English, Hindi, Spanish, and French.</p>
+            <p class="timeline-desc">Full-stack multilingual smart voice grocery assistant supporting English, Hindi, Spanish, and French on Vercel.</p>
           </div>
         </div>
       </div>
@@ -1908,23 +1910,23 @@ footer {
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <span class="timeline-date">2023 – 2027 (Expected)</span>
-            <div class="timeline-title">VIT Bhopal University</div>
+            <div class="timeline-title">Vellore Institute of Technology</div>
             <span class="timeline-tag tag-edu">Education</span>
-            <p class="timeline-desc">B.Tech in Computer Science &amp; Engineering — AI and Machine Learning. CGPA: 8.81.</p>
+            <p class="timeline-desc">B.Tech in Computer Science &amp; Engineering (AIML) · Kothri Kalan, Madhya Pradesh · CGPA: 8.86/10.</p>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <span class="timeline-date">Ongoing</span>
             <div class="timeline-title">PR, Outreach &amp; Content</div>
             <span class="timeline-tag tag-edu">Activity</span>
-            <p class="timeline-desc">Supporting stakeholder communication, outreach initiatives, content development, and cross-team coordination for college club.</p>
+            <p class="timeline-desc">Led stakeholder communications, partner outreach, and event coordination for college club.</p>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <span class="timeline-date">Completed</span>
             <div class="timeline-title">Diploma in Vocal Music</div>
             <span class="timeline-tag tag-edu">Diploma</span>
-            <p class="timeline-desc">Indira Kala Sangit Vishwavidyalaya.</p>
+            <p class="timeline-desc">Indira Kala Sangit Vishwavidyalaya — classical training cultivating discipline, precision, and focus.</p>
           </div>
         </div>
       </div>
@@ -1945,10 +1947,10 @@ footer {
     <div class="cert-grid">
 
       <div class="cert-card reveal">
-        <span class="cert-issuer-tag">Coursera · University of Michigan</span>
-        <div class="cert-name">Applied Machine Learning in Python</div>
-        <div class="cert-issuer">University of Michigan · Coursera</div>
-        <a class="cert-link" href="https://drive.google.com/drive/folders/1lhOXAjB9DiVIBHWTlwG_mYdg1POEb8Ky?usp=sharing" target="_blank" rel="noopener" aria-label="View Applied Machine Learning certificate">
+        <span class="cert-issuer-tag">Amazon Web Services</span>
+        <div class="cert-name">AWS Certified Cloud Practitioner</div>
+        <div class="cert-issuer">Cloud concepts, core AWS services, security, and pricing.</div>
+        <a class="cert-link" href="https://drive.google.com/drive/folders/1lhOXAjB9DiVIBHWTlwG_mYdg1POEb8Ky?usp=sharing" target="_blank" rel="noopener" aria-label="View AWS Certified Cloud Practitioner certificate">
           View Certificate
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
         </a>
@@ -1957,8 +1959,28 @@ footer {
       <div class="cert-card reveal">
         <span class="cert-issuer-tag">IBM Watson</span>
         <div class="cert-name">Generative AI</div>
-        <div class="cert-issuer">IBM Watson</div>
+        <div class="cert-issuer">Enterprise prompt engineering, model tuning, and LLM application deployment.</div>
         <a class="cert-link" href="https://drive.google.com/drive/folders/1lhOXAjB9DiVIBHWTlwG_mYdg1POEb8Ky?usp=sharing" target="_blank" rel="noopener" aria-label="View Generative AI certificate">
+          View Certificate
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+
+      <div class="cert-card reveal">
+        <span class="cert-issuer-tag">Coursera · University of Michigan</span>
+        <div class="cert-name">Applied Machine Learning in Python</div>
+        <div class="cert-issuer">Model evaluation, regression, clustering.</div>
+        <a class="cert-link" href="https://drive.google.com/drive/folders/1lhOXAjB9DiVIBHWTlwG_mYdg1POEb8Ky?usp=sharing" target="_blank" rel="noopener" aria-label="View Applied Machine Learning certificate">
+          View Certificate
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+
+      <div class="cert-card reveal">
+        <span class="cert-issuer-tag">Cisco Networking Academy</span>
+        <div class="cert-name">Networking Basics</div>
+        <div class="cert-issuer">Network architectures, IP protocols, and basic cybersecurity.</div>
+        <a class="cert-link" href="https://drive.google.com/drive/folders/1lhOXAjB9DiVIBHWTlwG_mYdg1POEb8Ky?usp=sharing" target="_blank" rel="noopener" aria-label="View Networking Basics certificate">
           View Certificate
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
         </a>
@@ -1979,16 +2001,6 @@ footer {
         <div class="cert-name">Introduction to IoT</div>
         <div class="cert-issuer">NPTEL, IIT Kharagpur · Elite + Silver</div>
         <a class="cert-link" href="https://drive.google.com/drive/folders/1lhOXAjB9DiVIBHWTlwG_mYdg1POEb8Ky?usp=sharing" target="_blank" rel="noopener" aria-label="View Introduction to IoT certificate">
-          View Certificate
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        </a>
-      </div>
-
-      <div class="cert-card reveal">
-        <span class="cert-issuer-tag">Cisco Networking Academy</span>
-        <div class="cert-name">Networking Basics</div>
-        <div class="cert-issuer">Cisco Networking Academy</div>
-        <a class="cert-link" href="https://drive.google.com/drive/folders/1lhOXAjB9DiVIBHWTlwG_mYdg1POEb8Ky?usp=sharing" target="_blank" rel="noopener" aria-label="View Networking Basics certificate">
           View Certificate
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
         </a>
@@ -2056,7 +2068,7 @@ footer {
           </a>
           <a class="btn btn-outline" href="https://linkedin.com/in/veeti-dewangan" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn btn-outline" href="https://github.com/VeetiDewangan" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn btn-outline" href="https://drive.google.com/file/d/1zKxr_dzrr1FpSbeqQEK0ReVOdD3_OPoV/view?usp=sharing" target="_blank" rel="noopener">Resume ↗</a>
+          <a class="btn btn-outline" href="./Veeti_Dewangan_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
         </div>
       </div>
     </div>
@@ -2094,7 +2106,7 @@ footer {
 /* ===========================================
    CONFIG — UPDATE THESE BEFORE PUBLISHING
 =========================================== */
-const RESUME_URL = "https://drive.google.com/file/d/1zKxr_dzrr1FpSbeqQEK0ReVOdD3_OPoV/view?usp=sharing";
+const RESUME_URL = "./Veeti_Dewangan_Resume.pdf";
 const CERTS_FOLDER_URL = "https://drive.google.com/drive/folders/1lhOXAjB9DiVIBHWTlwG_mYdg1POEb8Ky?usp=sharing";
 const PROJECT_URLS = {
   repoRover:  "https://github.com/VeetiDewangan/Repo-Rover",
@@ -2109,26 +2121,26 @@ const PROJECT_URLS = {
 =========================================== */
 const PROJECT_DATA = {
   "repo-rover": {
-    title: "Repo Rover — AI-Powered Code Navigator",
-    overview: "Repo Rover lets developers search and understand large codebases by asking questions in plain English. Instead of manually tracing function calls or running grep, you type a query and the system returns the five most relevant code snippets with an explanation or refactoring suggestion.",
-    problem: "Large codebases are notoriously hard to navigate. Grep returns too many results without context. Reading unfamiliar code takes hours. Repo Rover makes codebase exploration conversational.",
+    title: "Repo Rover — Codebase RAG Navigator & Vector Search Engine",
+    overview: "Repo Rover is an AI-driven RAG codebase intelligence platform enabling developers to query, inspect, and navigate large GitHub repositories via natural language — surfacing the top-5 relevant code snippets with explanations and refactoring recommendations.",
+    problem: "Large codebases are notoriously hard to navigate. Grep returns too many results without context, and reading unfamiliar repositories manually takes hours. Repo Rover makes codebase exploration semantic and conversational.",
     architecture: [
-      "Natural language query is received via Streamlit interface.",
-      "The codebase is parsed and chunked at AST function and class boundaries, preserving semantic context.",
-      "Each chunk is embedded using Gemini Embeddings and stored in TiDB Serverless vector database.",
-      "At query time, the user query is embedded and compared via cosine similarity — top-5 chunks retrieved.",
-      "Retrieved chunks + user query are passed to Llama 3, which generates a precise explanation or refactoring suggestion."
+      "Natural language query is received via a unified Streamlit interface.",
+      "End-to-end data pipeline parses unstructured source code using AST-based semantic chunking at syntax boundaries (classes and functions).",
+      "Dense 768-dimensional Gemini Embeddings are generated and indexed into TiDB Serverless Vector Database.",
+      "At query time, hybrid vector retrieval executes native SQL VEC_COSINE_DISTANCE queries to surface the top-5 most relevant code snippets with sub-second, low-latency retrieval.",
+      "Contextual retrieval and generation are orchestrated using Gemini 2.5 Flash to deliver code explanations and refactoring recommendations."
     ],
     decisions: [
-      "AST-based chunking over line-based splitting: ensures each retrieved chunk is a complete, meaningful unit of code rather than an arbitrary fragment.",
-      "TiDB Serverless: chosen for its serverless vector search capability with zero infrastructure management.",
-      "Llama 3 via local inference: avoids API costs and latency for the generation step while keeping context private."
+      "AST-based chunking over line-based splitting: ensures each retrieved chunk is a complete, meaningful unit of code (function or class) rather than an arbitrary fragment.",
+      "TiDB Serverless with native SQL VEC_COSINE_DISTANCE: combines serverless relational SQL filtering with sub-second vector search in a single database.",
+      "Gemini 2.5 Flash: provides fast, high-context code reasoning and refactoring recommendations over the retrieved snippets."
     ],
     challenges: [
       "Choosing the right chunk granularity — too fine loses context, too coarse drowns the retrieval signal.",
-      "Prompt engineering for code-aware generation: the model needs to respond to code differently than natural language queries."
+      "Prompt engineering for code-aware generation: grounding responses strictly in the retrieved top-5 AST snippets."
     ],
-    stack: ["Python", "LangChain", "Gemini Embeddings", "TiDB Serverless", "Llama 3", "Streamlit"],
+    stack: ["Python", "TiDB Serverless Vector DB", "Gemini Embeddings", "Gemini 2.5 Flash", "LangChain", "Streamlit"],
     github: PROJECT_URLS.repoRover,
     demo: null
   },
@@ -2157,28 +2169,27 @@ const PROJECT_DATA = {
     demo: null
   },
   "voicecart": {
-    title: "VoiceCart AI — Multilingual Voice Shopping Assistant",
-    overview: "VoiceCart AI is a voice-activated grocery shopping assistant that runs entirely in the browser. You add, update, reduce, and remove items from your cart by speaking — in English, Hindi (Devanagari & Hinglish), Spanish, or French. No typing needed.",
-    problem: "Voice interfaces for e-commerce mostly support only English and struggle with regional units, code-switching (Hinglish), and ambiguous commands. VoiceCart is built from the ground up for multilingual users.",
+    title: "VoiceCart AI — Multilingual Smart Voice Grocery Assistant",
+    overview: "VoiceCart AI is a full-stack AI-driven voice grocery assistant (JavaScript front end, Python Flask backend) handling real-time speech commands across 4 languages: English, Hindi (Devanagari & Hinglish), Spanish, and French.",
+    problem: "Voice interfaces for e-commerce mostly support only English and struggle with regional measurements, code-switching (Hinglish), and ambiguous commands. VoiceCart is engineered from the ground up for multilingual users.",
     architecture: [
-      "Web Speech API captures voice input and routes it to the intent classification engine.",
-      "Input is split on conjunctions ('and', ',', 'aur') to handle multi-item commands in a single utterance.",
-      "Intent engine classifies each phrase into ADD, REMOVE, REDUCE, or SET_QTY using Unicode-safe regex patterns.",
-      "Quantity parser normalises expressions: 'half kg', '500g', 'aadha kilo' all resolve to the same value.",
-      "Products matched against catalog with fuzzy token overlap; invalid items trigger audio alert + toast.",
-      "Every state change is persisted to localStorage and triggers a spoken TTS confirmation."
+      "Web Speech API captures real-time speech input and routes it to a client-side intent classification engine.",
+      "Intent engine distinguishes between 4 core actions (ADD, REMOVE, REDUCE, SET_QTY) with zero misinterpretations.",
+      "Custom regex Unicode parser handles Devanagari script and extracts colloquial regional measurements (“aadha kilo”, “dedh litre”, “1 1/2 dozen”) into precise numeric quantities.",
+      "Products are matched against the catalog with fuzzy token overlap; invalid items trigger audio alerts and visual feedback.",
+      "Deployed to production on Vercel with persistent local state and automated fallback audio feedback, achieving zero cold-start latency."
     ],
     decisions: [
-      "Unicode-safe regex patterns: standard ASCII word boundaries fail on Devanagari script — custom patterns were required.",
-      "No fall-through intent logic: commands are never misinterpreted between ADD and REMOVE, eliminating a major UX failure mode.",
-      "No build tools or frameworks: the entire NLP engine, voice parser, and state manager are vanilla JavaScript."
+      "Unicode-safe regex parser: standard ASCII word boundaries fail on Devanagari script — custom Unicode patterns were required for accurate extraction.",
+      "No fall-through intent logic: commands are strictly classified into ADD, REMOVE, REDUCE, or SET_QTY without misinterpretation.",
+      "Client-side voice & state pipeline with Python Flask backend: deployed on Vercel with persistent local state for zero cold-start latency."
     ],
     challenges: [
       "Correctly handling Devanagari script in regex without character class collisions.",
-      "Normalising fractional and regional quantity expressions across four languages.",
-      "Making switching languages update product names, TTS feedback, and category headers simultaneously."
+      "Normalising fractional and colloquial regional measurement expressions across four languages.",
+      "Keeping product names, TTS feedback, and fallback Web Audio cues synchronized when switching languages."
     ],
-    stack: ["JavaScript (ES6+)", "Web Speech API", "Web Audio API", "HTML5", "CSS3", "Python Flask", "Vercel"],
+    stack: ["JavaScript (ES6+)", "Web Speech API", "Web Audio API", "Python Flask", "Vercel"],
     github: PROJECT_URLS.voiceCart,
     demo: PROJECT_URLS.voiceCartDemo
   },
